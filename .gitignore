@@ -37,3 +37,7 @@ Thumbs.db
 !src/main/resources/*.properties
 credentials.json
 api-keys.json
+
+# LinkedIn credentials (HITORRO-17): never commit; use env vars LINKEDIN_API_KEY / LINKEDIN_API_SECRET
+linkedin_creds.txt
+**/linkedin_creds.txt

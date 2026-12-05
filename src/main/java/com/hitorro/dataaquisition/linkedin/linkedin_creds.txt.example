@@ -1,0 +1,4 @@
+# Placeholder only. Prefer env vars LINKEDIN_API_KEY and LINKEDIN_API_SECRET.
+# A local linkedin_creds.txt (gitignored) is NOT read by the code.
+LINKEDIN_API_KEY=<your-linkedin-api-key>
+LINKEDIN_API_SECRET=<your-linkedin-api-secret>
