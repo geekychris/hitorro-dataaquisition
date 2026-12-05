@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Dec 05 01:58:32 UTC 2026
+rocksdbjni-10.4.2-linux32-musl.jar>central=
+rocksdbjni-10.4.2-linux32.jar>central=
+rocksdbjni-10.4.2-linux64-musl.jar>central=
+rocksdbjni-10.4.2-linux64.jar>central=
+rocksdbjni-10.4.2-osx.jar>central=
+rocksdbjni-10.4.2-win64.jar>central=
+rocksdbjni-10.4.2.jar>central=
+rocksdbjni-10.4.2.pom>central=
