@@ -176,3 +176,9 @@ To use this module in other Maven projects:
 ## License
 
 See project root for license information.
+
+## LinkedIn credentials
+
+Set `LINKEDIN_API_KEY` and `LINKEDIN_API_SECRET` in the environment (or a mounted secret). There is no
+default. See `src/main/java/com/hitorro/dataaquisition/linkedin/linkedin_creds.txt.example` for placeholders;
+any local `linkedin_creds.txt` is gitignored. Never commit real values.
